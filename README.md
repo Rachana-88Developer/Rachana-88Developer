@@ -1,35 +1,20 @@
-# Hi, I'm Rachana Hinge 👋
+# Hi, I'm Rachana Hinge
 
-### AI/ML Engineer | Generative AI | Applied Machine Learning | Research & Development
+Final-year B.Tech (AI/ML) student at DES Pune University with hands on experience in distributed systems, multi-layered RAG pipelines, Generative AI, and production-grade  oftware deployment. 
 
-I am a Computer Science Engineering student passionate about building intelligent applications, exploring emerging AI technologies, and turning research ideas into practical solutions.
+**I Built Projects, Products and Software That people can actually use .**
 
-My interests lie at the intersection of Machine Learning, Deep Learning, Generative AI and healthcare innovation.
+Co-authored an IEEE research paper on ML classification. Strong foundation in DSA, OOP, OS, and algorithms with real-world exposure to agile engineering environments across US and India. 
 
-I enjoy experimenting with AI architectures, developing RAG-based applications, evaluating model performance, and building technology that addresses real-world challenges.
+## Technical Skills
 
----
-
-## 🚀 About Me
-
-- 🎓 Computer Science Engineering student at DES Pune University.
-- 🤖 Interested in Machine Learning, Deep Learning and Generative AI.
-- 🧠 Exploring LLMs, RAG pipelines, hallucination detection and AI agents.
-- 🏥 Worked on AI/ML applications in the healthcare domain.
-- 🔬 Interested in applied AI research and reproducible experimentation.
-- 💡 Focused on building practical, scalable and reliable software solutions.
-
----
-
-## 🛠️ Technical Skills
-
-**Programming Languages**
+**Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**AI, Machine Learning & GenAI**
+**Machine Learning & AI**
 
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-102A43?style=for-the-badge)
 ![Deep Learning](https://img.shields.io/badge/Deep_Learning-6A5ACD?style=for-the-badge)
@@ -53,29 +38,27 @@ I enjoy experimenting with AI architectures, developing RAG-based applications, 
 
 ---
 
-## 💻 Featured Projects
+## Projects
 
-### 🔍 LLM Hallucination Detection
-Research focused on identifying unreliable LLM-generated responses using hidden-layer activations and machine learning classifiers.
+### LLM Hallucination Detection
+Trained classifiers on an LLM's internal layer activations to spot when the model makes things up.
+- **What I used:** Python, PyTorch, scikit-learn
 
-**Focus:** LLM interpretability, activation analysis, classification and model evaluation.
+### PraxiaOne
+A healthcare Q&A app that pairs a graph database with vector search to pull accurate medical context for local LLMs.
+- **What I used:** Python, Django, Ollama, Qdrant, Neo4j
 
-### 🏥 PraxiaOne – AI Healthcare Application
-An AI-powered healthcare application combining machine learning, Retrieval-Augmented Generation and information retrieval.
+### FeatherForecast
+Analyzed bird call audio features to test if shifts in vocal patterns can help predict local weather changes, using PSO and GWO for feature selection.
+- **What I used:** Python, audio signal processing, optimization algorithms
 
-**Technologies:** Python, Django, Ollama, Qdrant and Neo4j.
-
-### 🪶 FeatherForcaste
-An experimental project exploring bird vocalizations and their potential applications in climate prediction using optimization techniques.
-
-**Focus:** Audio analysis, predictive modelling, PSO and GWO.
-
-### 🎓 Avatar Tutor
-An AI-powered interactive teaching assistant designed to explore more engaging digital learning experiences.
+### Avatar Tutor
+An interactive study assistant built to make topic explanations more conversational.
+- **What I used:** Python, LLMs, web frontend
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rachana-88Developer&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
 
@@ -83,12 +66,7 @@ An AI-powered interactive teaching assistant designed to explore more engaging d
 
 ---
 
-## 🤝 Let's Connect
+## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rachana-hinge/)
-
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Rachana-88Developer)
-
----
-
-### *Building intelligent solutions. Exploring new possibilities. Learning continuously.* 🚀
