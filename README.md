@@ -1,118 +1,94 @@
-# RACHANA HINGE
+# Hi, I'm Rachana Hinge 👋
 
-### `Machine Learning` × `Deep Learning` × `Generative AI` × `Research`
+### AI/ML Engineer | Generative AI | Applied Machine Learning | Research & Development
 
-\<p align="center">   \<a href="[https://github.com/Rachana-88Developer](https://github.com/Rachana-88Developer)">GitHub\</a> ·   \<a href="[https://www.linkedin.com/in/rachana-hinge/](https://www.linkedin.com/in/rachana-hinge/)">LinkedIn\</a> ·   \<a href="mailto\:rachanahinge123\@gmail.com">Contact\</a> \</p>
+I am a Computer Science Engineering student passionate about building intelligent applications, exploring emerging AI technologies, and turning research ideas into practical solutions.
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/FOCUS-MACHINE_LEARNING-7C3AED?style=for-the-badge](https://img.shields.io/badge/FOCUS-MACHINE_LEARNING-7C3AED?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/EXPLORING-DEEP_LEARNING-2563EB?style=for-the-badge](https://img.shields.io/badge/EXPLORING-DEEP_LEARNING-2563EB?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/INTEREST-GENAI-0891B2?style=for-the-badge](https://img.shields.io/badge/INTEREST-GENAI-0891B2?style=for-the-badge)" /> \</p>
+My interests lie at the intersection of Machine Learning, Deep Learning, Generative AI and healthcare innovation.
 
----
-
-## `01` — PROJECT CONTROL ROOM
-
-A selection of projects, experiments and ideas I've been working on.
-
-| PROJECT                | AREA                                          | EXPLORE                                                                     |
-| ---------------------- | --------------------------------------------- | --------------------------------------------------------------------------- |
-| 🪶 **FeatherForcaste** | Bird audio · Climate prediction · PSO · GWO   | [View repository ↗](https://github.com/Rachana-88Developer/FeatherForcaste) |
-| 🧠 **Alzheimer-Temp**  | Machine learning · Deep learning · Healthcare | [View repository ↗](https://github.com/Rachana-88Developer/Alzheimer-Temp)  |
-| ⏳ **Chrono_D**         | AI · Frontend · Backend                       | [View repository ↗](https://github.com/Rachana-88Developer/Chrono_D)        |
-| 💻 **Portfolio**       | Personal portfolio · Web development          | [View repository ↗](https://github.com/Rachana-88Developer/Portfolio)       |
-
-\<details> \<summary>\<b>🔬 Research work — LLM Hallucination Detection\</b>\</summary>
-
-Exploring whether internal representations of large language models can help identify unreliable generated answers.
-
-- Frozen LLM layer activations
-- Feature-based machine learning detectors
-- Random Forest, CNN and BiLSTM experiments
-- Model evaluation using confusion matrices and ROC-AUC
-
-**Research direction:** identifying and flagging unreliable responses, not claiming to eliminate hallucinations.
-
-\</details>
-
-\<details>
-\<summary>\<b>🏥 Applied AI — PraxiaOne Healthcare\</b>\</summary>
-
-AI/ML development work in a healthcare application during my internship at PrimeNumerics.
-
-Areas explored:
-
-- Machine learning model development
-- Retrieval-Augmented Generation (RAG)
-- Ollama and Qdrant
-- Django-based application integration
-
-\</details>
-
-\<details>
-\<summary>\<b>🎓 Avatar Tutor — AI in Education\</b>\</summary>
-
-An AI-powered interactive teaching assistant concept developed with Team Teachnify for an IEEE AI in Education hackathon.
-
-[Explore my GitHub repositories](https://github.com/Rachana-88Developer?tab=repositories)
-
-\</details>
+I enjoy experimenting with AI architectures, developing RAG-based applications, evaluating model performance, and building technology that addresses real-world challenges.
 
 ---
 
-## `02` — RESEARCH INTERESTS
+## 🚀 About Me
 
-| RESEARCH AREA               | QUESTIONS I WANT TO EXPLORE                                            |
-| --------------------------- | ---------------------------------------------------------------------- |
-| **Reliable AI & LLMs**      | Can model internals help detect hallucinations and unreliable outputs? |
-| **Deep Learning**           | How can neural architectures learn meaningful representations?         |
-| **Explainable AI**          | How can we make model decisions more interpretable?                    |
-| **NLP & Transformers**      | How do language models represent and process information?              |
-| **AI for Healthcare**       | How can ML support meaningful healthcare applications?                 |
-| **Optimization Algorithms** | How can PSO, GWO and related methods improve model performance?        |
+- 🎓 Computer Science Engineering student at DES Pune University.
+- 🤖 Interested in Machine Learning, Deep Learning and Generative AI.
+- 🧠 Exploring LLMs, RAG pipelines, hallucination detection and AI agents.
+- 🏥 Worked on AI/ML applications in the healthcare domain.
+- 🔬 Interested in applied AI research and reproducible experimentation.
+- 💡 Focused on building practical, scalable and reliable software solutions.
 
 ---
 
-## `03` — TECH STACK
+## 🛠️ Technical Skills
 
-**Languages & Development**
+**Programming Languages**
 
-`Python` `Java` `JavaScript` `SQL` `React` `Django` `Flask`
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**Machine Learning & AI**
+**AI, Machine Learning & GenAI**
 
-`Scikit-learn` `TensorFlow` `Deep Learning` `BERT` `NLP`
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-102A43?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-6A5ACD?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-00897B?style=for-the-badge)
+![BERT](https://img.shields.io/badge/BERT-FFB000?style=for-the-badge)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 
-**Generative AI & Data**
+**Frameworks & Databases**
 
-`RAG` `Ollama` `Qdrant` `Neo4j` `MySQL`
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white)
 
-*Technologies shown reflect tools and areas I've worked with or explored.*
+**Tools**
 
----
-
-## `04` — EXPERIENCE
-
-**AI/ML Research & Tools Intern — PrimeNumerics**
-
-`Jan 2026 – Mar 2026`
-
-Worked on AI/ML development in the healthcare domain, including model development and RAG-based application workflows.
-
----
-
-## `05` — GITHUB ANALYTICS
-
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Rachana-88Developer&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api?username=Rachana-88Developer\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Rachana-88Developer&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api/top-langs/?username=Rachana-88Developer\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117)" /> \</p>
-
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Rachana-88Developer&theme=tokyonight&hide_border=true&background=0D1117](https://streak-stats.demolab.com?user=Rachana-88Developer\&theme=tokyonight\&hide_border=true\&background=0D1117)" /> \</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## `06` — CURRENTLY EXPLORING
+## 💻 Featured Projects
 
-- Deep learning architectures and representation learning
-- LLM internals and hallucination detection
-- Research-driven machine learning
-- Building practical AI systems beyond proof-of-concept demos
+### 🔍 LLM Hallucination Detection
+Research focused on identifying unreliable LLM-generated responses using hidden-layer activations and machine learning classifiers.
+
+**Focus:** LLM interpretability, activation analysis, classification and model evaluation.
+
+### 🏥 PraxiaOne – AI Healthcare Application
+An AI-powered healthcare application combining machine learning, Retrieval-Augmented Generation and information retrieval.
+
+**Technologies:** Python, Django, Ollama, Qdrant and Neo4j.
+
+### 🪶 FeatherForcaste
+An experimental project exploring bird vocalizations and their potential applications in climate prediction using optimization techniques.
+
+**Focus:** Audio analysis, predictive modelling, PSO and GWO.
+
+### 🎓 Avatar Tutor
+An AI-powered interactive teaching assistant designed to explore more engaging digital learning experiences.
 
 ---
 
-\<p align="center">   \<b>Curiosity → Experiments → Research → Real-world systems.\</b>   \<br/>   \<sub>Less noise. More meaningful work.\</sub> \</p>
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rachana-88Developer&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rachana-88Developer&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+## 🤝 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/rachana-hinge/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Rachana-88Developer)
+
+---
+
+### *Building intelligent solutions. Exploring new possibilities. Learning continuously.* 🚀
