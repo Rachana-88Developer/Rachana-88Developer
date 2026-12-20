@@ -1,66 +1,118 @@
-# Rachana Hinge ⚡
-### `AI/ML` · `GenAI` · `Research` · `Building things`
+# RACHANA HINGE
 
-> curious mind. messy experiments. meaningful builds.
+### `Machine Learning` × `Deep Learning` × `Generative AI` × `Research`
 
-I'm a CSE student who likes figuring out how things work — especially when there's AI involved.
+\<p align="center">   \<a href="[https://github.com/Rachana-88Developer](https://github.com/Rachana-88Developer)">GitHub\</a> ·   \<a href="[https://www.linkedin.com/in/rachana-hinge/](https://www.linkedin.com/in/rachana-hinge/)">LinkedIn\</a> ·   \<a href="mailto\:rachanahinge123\@gmail.com">Contact\</a> \</p>
 
-Most of my time goes into experimenting with ML models, building GenAI applications, exploring research ideas and turning "what if?" into actual code.
-
-Currently teaching machines to be a little more reliable. :)
+\<p align="center">   \<img src="[https://img.shields.io/badge/FOCUS-MACHINE_LEARNING-7C3AED?style=for-the-badge](https://img.shields.io/badge/FOCUS-MACHINE_LEARNING-7C3AED?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/EXPLORING-DEEP_LEARNING-2563EB?style=for-the-badge](https://img.shields.io/badge/EXPLORING-DEEP_LEARNING-2563EB?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/INTEREST-GENAI-0891B2?style=for-the-badge](https://img.shields.io/badge/INTEREST-GENAI-0891B2?style=for-the-badge)" /> \</p>
 
 ---
 
-### 🧪 what I'm into lately
+## `01` — PROJECT CONTROL ROOM
 
-- **LLMs & GenAI** — RAG, AI agents and hallucination detection.
-- **Machine Learning** — model experimentation, evaluation and optimization.
-- **Healthcare AI** — building intelligent systems for healthcare applications.
-- **Research** — understanding what's happening under the hood, not just making things run.
+A selection of projects, experiments and ideas I've been working on.
 
-### ⚙️ my toolkit
+| PROJECT                | AREA                                          | EXPLORE                                                                     |
+| ---------------------- | --------------------------------------------- | --------------------------------------------------------------------------- |
+| 🪶 **FeatherForcaste** | Bird audio · Climate prediction · PSO · GWO   | [View repository ↗](https://github.com/Rachana-88Developer/FeatherForcaste) |
+| 🧠 **Alzheimer-Temp**  | Machine learning · Deep learning · Healthcare | [View repository ↗](https://github.com/Rachana-88Developer/Alzheimer-Temp)  |
+| ⏳ **Chrono_D**         | AI · Frontend · Backend                       | [View repository ↗](https://github.com/Rachana-88Developer/Chrono_D)        |
+| 💻 **Portfolio**       | Personal portfolio · Web development          | [View repository ↗](https://github.com/Rachana-88Developer/Portfolio)       |
 
-`Python` `Java` `JavaScript` `Deep Learning` `BERT` `Ollama` `Django` `React` `Qdrant` `Neo4j` `MySQL`
+\<details> \<summary>\<b>🔬 Research work — LLM Hallucination Detection\</b>\</summary>
 
-### 💻 things I've been building
+Exploring whether internal representations of large language models can help identify unreliable generated answers.
 
-**01. LLM Hallucination Detection** 🔍
+- Frozen LLM layer activations
+- Feature-based machine learning detectors
+- Random Forest, CNN and BiLSTM experiments
+- Model evaluation using confusion matrices and ROC-AUC
 
-Looking beyond generated text and exploring hidden-layer activations to identify unreliable LLM responses.
+**Research direction:** identifying and flagging unreliable responses, not claiming to eliminate hallucinations.
 
-*36-layer activation analysis · ML classifiers · Model evaluation*
+\</details>
 
-**02. PraxiaOne — Healthcare AI** 🏥
+\<details>
+\<summary>\<b>🏥 Applied AI — PraxiaOne Healthcare\</b>\</summary>
 
-Working on an AI-powered healthcare application combining ML and RAG for intelligent information retrieval.
+AI/ML development work in a healthcare application during my internship at PrimeNumerics.
 
-*Python · Django · Ollama · Qdrant · Neo4j*
+Areas explored:
 
-**03. FeatherForcaste** 🪶
+- Machine learning model development
+- Retrieval-Augmented Generation (RAG)
+- Ollama and Qdrant
+- Django-based application integration
 
-Exploring the connection between bird vocalizations and climate prediction through audio analysis and optimization techniques.
+\</details>
 
-*Audio processing · PSO · GWO*
+\<details>
+\<summary>\<b>🎓 Avatar Tutor — AI in Education\</b>\</summary>
 
-**04. Avatar Tutor** 🎓
+An AI-powered interactive teaching assistant concept developed with Team Teachnify for an IEEE AI in Education hackathon.
 
-An interactive AI-powered teaching assistant built around making digital learning more engaging.
+[Explore my GitHub repositories](https://github.com/Rachana-88Developer?tab=repositories)
+
+\</details>
 
 ---
 
-### 🧠 currently learning
+## `02` — RESEARCH INTERESTS
 
-How to build AI systems that are not just impressive in a demo, but useful and reliable outside it.
-
-### 🌐 outside the terminal
-
-[LinkedIn](https://www.linkedin.com/in/rachana-hinge/) · [GitHub](https://github.com/Rachana-88Developer)
+| RESEARCH AREA               | QUESTIONS I WANT TO EXPLORE                                            |
+| --------------------------- | ---------------------------------------------------------------------- |
+| **Reliable AI & LLMs**      | Can model internals help detect hallucinations and unreliable outputs? |
+| **Deep Learning**           | How can neural architectures learn meaningful representations?         |
+| **Explainable AI**          | How can we make model decisions more interpretable?                    |
+| **NLP & Transformers**      | How do language models represent and process information?              |
+| **AI for Healthcare**       | How can ML support meaningful healthcare applications?                 |
+| **Optimization Algorithms** | How can PSO, GWO and related methods improve model performance?        |
 
 ---
 
-<sub>less hype. more experiments. better code. ⚡</sub>
-### 📊 the GitHub side of things
+## `03` — TECH STACK
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Rachana-88Developer&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF)
+**Languages & Development**
 
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rachana-88Developer&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF)
+`Python` `Java` `JavaScript` `SQL` `React` `Django` `Flask`
+
+**Machine Learning & AI**
+
+`Scikit-learn` `TensorFlow` `Deep Learning` `BERT` `NLP`
+
+**Generative AI & Data**
+
+`RAG` `Ollama` `Qdrant` `Neo4j` `MySQL`
+
+*Technologies shown reflect tools and areas I've worked with or explored.*
+
+---
+
+## `04` — EXPERIENCE
+
+**AI/ML Research & Tools Intern — PrimeNumerics**
+
+`Jan 2026 – Mar 2026`
+
+Worked on AI/ML development in the healthcare domain, including model development and RAG-based application workflows.
+
+---
+
+## `05` — GITHUB ANALYTICS
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Rachana-88Developer&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api?username=Rachana-88Developer\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Rachana-88Developer&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api/top-langs/?username=Rachana-88Developer\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117)" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Rachana-88Developer&theme=tokyonight&hide_border=true&background=0D1117](https://streak-stats.demolab.com?user=Rachana-88Developer\&theme=tokyonight\&hide_border=true\&background=0D1117)" /> \</p>
+
+---
+
+## `06` — CURRENTLY EXPLORING
+
+- Deep learning architectures and representation learning
+- LLM internals and hallucination detection
+- Research-driven machine learning
+- Building practical AI systems beyond proof-of-concept demos
+
+---
+
+\<p align="center">   \<b>Curiosity → Experiments → Research → Real-world systems.\</b>   \<br/>   \<sub>Less noise. More meaningful work.\</sub> \</p>
