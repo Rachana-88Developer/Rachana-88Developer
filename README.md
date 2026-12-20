@@ -1,6 +1,6 @@
 # Hi, I'm Rachana Hinge
 
-Final-year B.Tech (AI/ML) student at DES Pune University with hands on experience in distributed systems, multi-layered RAG pipelines, Generative AI, and production-grade  oftware deployment. 
+Final-year B.Tech (AI/ML) student at DES Pune University with hands-on experience in distributed systems, multi-layered RAG pipelines, Generative AI, and production-grade  Software Deployment. 
 
 **I Built Projects, Products and Software That people can actually use .**
 
