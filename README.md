@@ -1,10 +1,10 @@
 # Hi, I'm Rachana Hinge
 
-Final-year B.Tech (AI/ML) student at DES Pune University with hands-on experience in distributed systems, multi-layered RAG pipelines, Generative AI, and production-grade  Software Deployment. 
+Final-year B.Tech (AI/ML) student at DES Pune University with hands-on experience in distributed systems, multi-layered RAG pipelines, Generative AI, and production-grade software deployment.
 
-**I Built Projects, Products and Software That people can actually use .**
+**I built projects, products, and software that people can actually use.**
 
-Co-authored an IEEE research paper on ML classification. Strong foundation in DSA, OOP, OS, and algorithms with real-world exposure to agile engineering environments across US and India. 
+Co-authored an IEEE research paper on ML classification. Strong foundation in DSA, OOP, OS, and algorithms with real-world exposure to agile engineering environments across the US and India.
 
 ## Technical Skills
 
@@ -40,15 +40,15 @@ Co-authored an IEEE research paper on ML classification. Strong foundation in DS
 
 ## Projects
 
-### LLM Hallucination Detection
-Trained classifiers on an LLM's internal layer activations to spot when the model makes things up.
-- **What I used:** Python, PyTorch, scikit-learn
+### Alzhimer_App (Alzheimer’s Disease Stage Detection)
+An MRI-based diagnostic app built on real clinical data to detect and classify five stages of Alzheimer’s disease, backed by model benchmarking and complexity analysis.
+- **What I used:** Python, MATLAB, scikit-learn, PyTorch, TensorFlow (SVM, KNN, Decision Tree, Random Forest)
 
-### PraxiaOne
+### PraxiaOne (ChronoD- Chronic Disease detection + Wellness app) 
 A healthcare Q&A app that pairs a graph database with vector search to pull accurate medical context for local LLMs.
 - **What I used:** Python, Django, Ollama, Qdrant, Neo4j
 
-### FeatherForecast
+### FeatherForcaste (Weather Prediction Using Birds Sound)
 Analyzed bird call audio features to test if shifts in vocal patterns can help predict local weather changes, using PSO and GWO for feature selection.
 - **What I used:** Python, audio signal processing, optimization algorithms
 
