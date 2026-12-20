@@ -40,7 +40,7 @@ Co-authored an IEEE research paper on ML classification. Strong foundation in DS
 
 ## Projects
 
-### Alzhimer_App (Alzheimer’s Disease Stage Detection)
+### Alzheimer_App (Alzheimer’s Disease Stage Detection)
 An MRI-based diagnostic app built on real clinical data to detect and classify five stages of Alzheimer’s disease, backed by model benchmarking and complexity analysis.
 - **What I used:** Python, MATLAB, scikit-learn, PyTorch, TensorFlow (SVM, KNN, Decision Tree, Random Forest)
 
